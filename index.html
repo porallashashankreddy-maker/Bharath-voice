@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bharat Voice | Your Voice, Your Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">BV</div>
+      <div><h1>Bharat Voice</h1><p>Your voice, your assistant</p></div>
+      <span class="demo-badge">DEMO</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">VOICE-FIRST • INDIA</p>
+      <h2>Don't type.<br/><span>Just speak.</span></h2>
+      <p class="intro">Ask a question in a language you feel comfortable with. This prototype demonstrates the voice experience.</p>
+      <label for="language">Choose language</label>
+      <select id="language">
+        <option value="en-IN">English</option><option value="te-IN">Telugu</option><option value="hi-IN">Hindi</option>
+        <option value="ta-IN">Tamil</option><option value="kn-IN">Kannada</option><option value="ml-IN">Malayalam</option><option value="mr-IN">Marathi</option>
+      </select>
+      <button id="micButton" class="mic-button" aria-label="Start speaking"><span class="mic-icon">🎙️</span><span>Tap to speak</span></button>
+      <p id="status" class="status" role="status">Or type your question below.</p>
+      <form id="questionForm" class="ask-form">
+        <input id="question" type="text" placeholder="Type your question here…" aria-label="Type a question" />
+        <button type="submit">Ask</button>
+      </form>
+    </section>
+
+    <section class="answer-card" aria-live="polite">
+      <h3>Your question</h3><p id="heardText" class="muted">Your question will appear here.</p>
+      <hr />
+      <h3>Bharat Voice reply</h3><p id="answerText">Try asking about learning, farming, or government schemes.</p>
+      <button id="speakButton" class="secondary" disabled>🔊 Read reply aloud</button>
+      <small class="notice">Demo mode: responses are sample information, not live AI advice or official guidance.</small>
+    </section>
+
+    <section class="quick-actions">
+      <h3>Explore topics</h3>
+      <div class="tiles">
+        <button class="topic" data-topic="farmer">🌱 Farmer support</button>
+        <button class="topic" data-topic="student">📚 Student learning</button>
+        <button class="topic" data-topic="services">🏛️ Government schemes</button>
+        <button class="topic" data-topic="accessibility">🧑‍🦳 Easy phone help</button>
+      </div>
+    </section>
+    <footer>Built as a student prototype • Bharat Voice</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

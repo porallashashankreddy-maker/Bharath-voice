@@ -1,0 +1,20 @@
+:root { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:#17213c; background:#f3f6fc; }
+* { box-sizing:border-box; }
+body { margin:0; padding:24px 14px; }
+.app-shell { max-width:620px; margin:0 auto; }
+.topbar { display:flex; align-items:center; gap:14px; padding:8px 4px 24px; }
+.brand-mark { width:48px;height:48px;border-radius:15px;background:#244ed8;color:white;display:grid;place-items:center;font-weight:900;letter-spacing:-1px;box-shadow:0 8px 20px #244ed833; }
+h1 { font-size:1.2rem; margin:0; } .topbar p { margin:2px 0 0;color:#65718b;font-size:.9rem; }
+.demo-badge { margin-left:auto;background:#fff1cf;color:#815300;border-radius:30px;padding:7px 11px;font-weight:800;font-size:.75rem;letter-spacing:.08em; }
+.hero { background:linear-gradient(140deg,#e7edff,#fff);border:1px solid #dce5ff;border-radius:26px;padding:24px 20px;box-shadow:0 12px 30px #1d397c0a; }
+.eyebrow { font-size:.75rem;letter-spacing:.16em;font-weight:800;color:#3454bb; }
+h2 { font-size:2.35rem;line-height:1.08;letter-spacing:-.04em;margin:10px 0; } h2 span { color:#2450d8; }
+.intro { color:#5c6880;line-height:1.5; } label { display:block;font-weight:700;margin:18px 0 7px; }
+select,input { width:100%;padding:14px;border:1px solid #cfd8e9;border-radius:13px;background:#fff;font:inherit;color:inherit; }
+.mic-button { margin:18px auto 8px;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:280px;border:0;border-radius:18px;padding:18px;background:#244ed8;color:white;font:inherit;font-weight:800;box-shadow:0 8px 20px #244ed833;cursor:pointer; }
+.mic-button.listening { background:#a83142; } .mic-icon { font-size:1.35rem; }.status{text-align:center;color:#65718b;font-size:.9rem;min-height:1.5em;}
+.ask-form { display:flex;gap:8px;margin-top:12px; } .ask-form button { border:0;background:#182744;color:#fff;border-radius:12px;padding:0 18px;font-weight:700;cursor:pointer; }
+.answer-card,.quick-actions { background:white;border:1px solid #e0e6ef;border-radius:22px;padding:20px;margin-top:16px; } h3 { margin:0 0 10px;font-size:1.05rem; } .muted { color:#6c7890; } #answerText { line-height:1.55; }
+hr { border:0;border-top:1px solid #e8edf4;margin:18px 0; }.secondary { background:#edf2ff;color:#244ed8;border:0;border-radius:12px;padding:12px 14px;font-weight:700;cursor:pointer; } .secondary:disabled { opacity:.45;cursor:not-allowed; }
+.notice { display:block;margin-top:12px;color:#8b6c27;line-height:1.45; }.tiles { display:grid;grid-template-columns:1fr 1fr;gap:10px; }.topic { border:1px solid #dbe3ef;background:#f8faff;border-radius:14px;padding:15px 12px;text-align:left;font:inherit;cursor:pointer; } footer { text-align:center;color:#8a95a8;font-size:.8rem;padding:24px 8px; }
+@media(min-width:500px){body{padding:32px}.hero{padding:30px}.tiles{grid-template-columns:1fr 1fr;}}
